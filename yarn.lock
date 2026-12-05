@@ -2125,7 +2125,7 @@
     react-is "^19.3.1"
     use-latest-callback "^0.2.4"
 
-"@react-navigation/elements@^2.9.45":
+"@react-navigation/elements@^2.9.45", "@react-navigation/elements@^2.9.46":
   version "2.9.46"
   resolved "https://registry.yarnpkg.com/@react-navigation/elements/-/elements-2.9.46.tgz#c9cc32a1b844ee55e9ca7cfbb4209cee9b523561"
   integrity sha512-jRu3EnJDesK2cAB7Sd02825ZwRL3tgG7FLBWG7hpPdxTAopu2aAMK7omPBgWuaGdp37eFusJGwTy6E6j6msWcw==
@@ -2153,12 +2153,12 @@
   dependencies:
     nanoid "^3.3.20"
 
-"@react-navigation/stack@7.12.1":
-  version "7.12.1"
-  resolved "https://registry.yarnpkg.com/@react-navigation/stack/-/stack-7.12.1.tgz#1c25116fbe21e54c843cb268629a3294927a4020"
-  integrity sha512-4KEoho3yVy58B1Myj5ZNiSVmA8U8YfVbJrZT23uyA5pUy2dqPANH3REQ/zx/nMw4I62EVvqPHYLLbfGzI9/wTQ==
+"@react-navigation/stack@7.12.2":
+  version "7.12.2"
+  resolved "https://registry.yarnpkg.com/@react-navigation/stack/-/stack-7.12.2.tgz#1ba2a2fb22b9a5c196a7bfcc030f76e7cbfbfb9e"
+  integrity sha512-P9rDn8+L23eC5fA/P0gkMJ6HtS2cBZ7XVd0oStFfXwgBvpZ2+cn+K7nIaYbWexvPrQrPLloWI9ef6/k086/hUA==
   dependencies:
-    "@react-navigation/elements" "^2.9.45"
+    "@react-navigation/elements" "^2.9.46"
     color "^4.2.3"
     use-latest-callback "^0.2.4"
 

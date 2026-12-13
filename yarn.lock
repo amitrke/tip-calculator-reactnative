@@ -2082,12 +2082,12 @@
     invariant "^2.2.4"
     nullthrows "^1.1.1"
 
-"@react-navigation/bottom-tabs@7.21.0":
-  version "7.21.0"
-  resolved "https://registry.yarnpkg.com/@react-navigation/bottom-tabs/-/bottom-tabs-7.21.0.tgz#43fe7fb7ea0eea5cff83bbcde5265b3062aa6223"
-  integrity sha512-G3P88TPiHw9rxGhstwdeVgaBj3YQl8emiF8zLgyfXOF2AIk31myIrtDQeu2Mg5Ad7YWMs4W8zkXuD78xChlTHQ==
+"@react-navigation/bottom-tabs@7.22.0":
+  version "7.22.0"
+  resolved "https://registry.yarnpkg.com/@react-navigation/bottom-tabs/-/bottom-tabs-7.22.0.tgz#d862f9d563295e32ef89fc073ac22ad7280253cf"
+  integrity sha512-k11ZTih3f3ZP2cGglnVlohdpGkd63NMaj9IYHrKnfSVD1raU1aR9FrIKvZk7XrF2cTAVoMd+O55gaeQfpffUxw==
   dependencies:
-    "@react-navigation/elements" "^2.9.45"
+    "@react-navigation/elements" "^2.9.46"
     color "^4.2.3"
     sf-symbols-typescript "^2.1.0"
 
@@ -2102,7 +2102,7 @@
     react-is "^19.3.1"
     use-latest-callback "^0.2.4"
 
-"@react-navigation/elements@^2.9.45", "@react-navigation/elements@^2.9.46":
+"@react-navigation/elements@^2.9.46":
   version "2.9.47"
   resolved "https://registry.yarnpkg.com/@react-navigation/elements/-/elements-2.9.47.tgz#bd95df47a01b42b5446f48d48d08fbfba2dbfc60"
   integrity sha512-QQiiEkrlVpYG+PqXq78kGs9Ktp1Kr6eK/8HpndoGFDaM403wKI7yQ+K3dnlIsWdv+q0d2cvhYA3LkgL/WCuPlw==

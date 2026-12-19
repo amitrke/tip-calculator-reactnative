@@ -4388,10 +4388,10 @@ lru-cache@^5.1.1:
   dependencies:
     yallist "^3.0.2"
 
-lucide-react-native@1.89.0:
-  version "1.89.0"
-  resolved "https://registry.yarnpkg.com/lucide-react-native/-/lucide-react-native-1.89.0.tgz#3ec7101e9ea6a24f9bece287515dd04b5d0be38d"
-  integrity sha512-qCUCly03oiDNCLTw1hWh/XKz/XacPnBZAWJadkK1RwqeZ+JNyjYTzAV9b6c8qJHkVEhMnABxrD/9Cx6S5ISiSA==
+lucide-react-native@1.93.0:
+  version "1.93.0"
+  resolved "https://registry.yarnpkg.com/lucide-react-native/-/lucide-react-native-1.93.0.tgz#73b345fb39fa11d23c32d7b6240c3ae9d2625982"
+  integrity sha512-zifcF5emU3TAEjmtwfRDa7kvM5rOinj3wfB2r8yPo/87hQS31uek8PsDdhL56zsmnuXNkxVVetuS+uN1hXoIWQ==
 
 makeerror@1.0.12:
   version "1.0.12"
@@ -5544,10 +5544,10 @@ regexpu-core@^6.5.4:
     unicode-match-property-ecmascript "^2.0.0"
     unicode-match-property-value-ecmascript "^2.2.1"
 
-regjsgen@^0.8.0:
-  version "0.8.0"
-  resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.8.0.tgz#df23ff26e0c5b300a6470cad160a9d090c3a37ab"
-  integrity sha512-RvwtGe3d7LvWiDQXeQw8p5asZUmfU1G/l6WbUXeHta7Y2PEIvBTwH6E2EfmYUK8pxcxEdEmaomqyp0vZZ7C+3Q==
+regjsgen@^0.9.0:
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.9.0.tgz#007bfdd952630251d7f419c3edf94ea62254302a"
+  integrity sha512-pwLZFojXYxEAHCEolXbCHyNOzg/9aDFwdJsMLZOoodsozl6MvIIj75/g0tHk0yyxmu5Fc+1dusy/MyJC4VwD/g==
 
 regjsparser@^1.0.1:
   version "1.0.2"
@@ -6391,4 +6391,3 @@ zod@^3.25.76:
   version "3.25.76"
   resolved "https://registry.yarnpkg.com/zod/-/zod-3.25.76.tgz#26841c3f6fd22a6a2760e7ccb719179768471e34"
   integrity sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==
-

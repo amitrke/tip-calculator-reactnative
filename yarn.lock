@@ -2082,12 +2082,12 @@
     invariant "^2.2.4"
     nullthrows "^1.1.1"
 
-"@react-navigation/bottom-tabs@7.22.0":
-  version "7.22.0"
-  resolved "https://registry.yarnpkg.com/@react-navigation/bottom-tabs/-/bottom-tabs-7.22.0.tgz#d862f9d563295e32ef89fc073ac22ad7280253cf"
-  integrity sha512-k11ZTih3f3ZP2cGglnVlohdpGkd63NMaj9IYHrKnfSVD1raU1aR9FrIKvZk7XrF2cTAVoMd+O55gaeQfpffUxw==
+"@react-navigation/bottom-tabs@7.22.1":
+  version "7.22.1"
+  resolved "https://registry.yarnpkg.com/@react-navigation/bottom-tabs/-/bottom-tabs-7.22.1.tgz#85fc5da66f2b24c7619b232894417323123332d6"
+  integrity sha512-p/WUJDnoZNO2dPeHoIugzDwsnx25dJCbA/zffe3y02rVqjD1dJ12xYbDP82R1aFPBAhGWDD4M4gEL6BMRSBE0A==
   dependencies:
-    "@react-navigation/elements" "^2.9.46"
+    "@react-navigation/elements" "^2.9.47"
     color "^4.2.3"
     sf-symbols-typescript "^2.1.0"
 
@@ -2102,7 +2102,7 @@
     react-is "^19.3.1"
     use-latest-callback "^0.2.4"
 
-"@react-navigation/elements@^2.9.46":
+"@react-navigation/elements@^2.9.46", "@react-navigation/elements@^2.9.47":
   version "2.9.48"
   resolved "https://registry.yarnpkg.com/@react-navigation/elements/-/elements-2.9.48.tgz#18424ba4e961fc8bb43ce2859a97c3c5209af069"
   integrity sha512-PLqOme3XVUB5zPvXHPngsJZYQ2E7Im+48g9kRfaesc3ymXXiZjqlYQsmKNR503WzGztHhvLSMnsP/YhvfqnJNA==
@@ -5544,10 +5544,10 @@ regexpu-core@^6.5.4:
     unicode-match-property-ecmascript "^2.0.0"
     unicode-match-property-value-ecmascript "^2.2.1"
 
-regjsgen@^0.8.0:
-  version "0.8.0"
-  resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.8.0.tgz#df23ff26e0c5b300a6470cad160a9d090c3a37ab"
-  integrity sha512-RvwtGe3d7LvWiDQXeQw8p5asZUmfU1G/l6WbUXeHta7Y2PEIvBTwH6E2EfmYUK8pxcxEdEmaomqyp0vZZ7C+3Q==
+regjsgen@^0.9.0:
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.9.0.tgz#007bfdd952630251d7f419c3edf94ea62254302a"
+  integrity sha512-pwLZFojXYxEAHCEolXbCHyNOzg/9aDFwdJsMLZOoodsozl6MvIIj75/g0tHk0yyxmu5Fc+1dusy/MyJC4VwD/g==
 
 regjsparser@^1.0.1:
   version "1.0.2"
@@ -6391,4 +6391,3 @@ zod@^3.25.76:
   version "3.25.76"
   resolved "https://registry.yarnpkg.com/zod/-/zod-3.25.76.tgz#26841c3f6fd22a6a2760e7ccb719179768471e34"
   integrity sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==
-

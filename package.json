@@ -36,7 +36,7 @@
     "expo": "^56.0.24",
     "expo-font": "~58.0.11",
     "expo-status-bar": "~58.0.4",
-    "lucide-react-native": "1.93.0",
+    "lucide-react-native": "1.96.0",
     "react": "19.2.9",
     "react-dom": "19.2.9",
     "react-native": "0.85.3",
@@ -53,7 +53,7 @@
   "devDependencies": {
     "@babel/core": "^7.29.17",
     "@types/react": "~19.2.14",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "private": true
 }
